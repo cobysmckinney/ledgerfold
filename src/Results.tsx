@@ -79,7 +79,7 @@ export function Results({ items, index, currencies, filters, onFilter, onSelect 
     {items.length ? <table aria-label="Invoices and unlinked payments">
       <thead><tr>
         <th scope="col">Reference</th><th scope="col">Customer</th>
-        <th scope="col">Amount</th><th scope="col">Status</th><th scope="col" aria-label="Details" />
+        <th scope="col">Amount</th><th scope="col">Status</th><th scope="col"><span className="sr-only">Details</span></th>
       </tr></thead>
       <tbody>
         {items.slice(start, end).map((item, i) => {
