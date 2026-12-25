@@ -1,0 +1,12 @@
+invoice_id,reference,customer,amount,currency
+AR-2047,INV-1047,Fern & Finch,1250.00,USD
+AR-2046,INV-1046,Northline Studio,860.00,USD
+AR-2045,INV-1045,Juniper House,540.00,EUR
+AR-2044,INV-1044,Acre Office,2100.00,USD
+AR-2043,INV-1043,Alta Works,480.00,USD
+AR-2042,INV-1042,Pico Paper Co.,710.00,GBP
+AR-2041,INV-1041,Flora Supply,340.00,USD
+AR-2040,INV-1040,Halcyon Press,925.00,USD
+AR-2039,INV-1040,Cobalt Editions,612.00,USD
+AR-2038,INV-1038,Maple & Cove,331.25,CAD
+AR-2037,INV-1037,"Echo, Reed & Co.",38000,JPY

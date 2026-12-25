@@ -1,0 +1,13 @@
+payment_id,reference,customer,amount,currency
+PAY-8821,INV-1047,Fern & Finch,700.00,USD
+PAY-8822,INV-1047,Fern & Finch,500.00,USD
+PAY-8820,INV-1046,Northline Studio,860.00,USD
+PAY-8819,INV-1045,Juniper House,210.35,EUR
+PAY-8818,INV-1045,Juniper House,329.65,EUR
+PAY-8817,INV-1043,Alta Works,240.00,USD
+PAY-8816,INV-1043,Alta Works,240.00,USD
+PAY-8815,INV-1042,Pico Paper Co.,710.00,GBP
+PAY-8814,INV-1041,Flora Supply,340.00,USD
+PAY-8813,INV-1040,Halcyon Press,925.00,USD
+PAY-8812,INV-1038,Maple & Cove,331.25,CAD
+PAY-8811,INV-1037,"Echo, Reed & Co.",38000,JPY
